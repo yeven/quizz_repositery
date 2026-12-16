@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>SVT 4ème</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<div class="stats" id="stats" role="status" aria-live="polite"><span>Ma session</span><span><b id="stat-t">0/0</b> bonnes réponses</span><span><b id="stat-p">–</b> de réussite</span><button class="btn" id="stat-r">Remettre à zéro</button></div>
+<nav class="pages" id="pages" aria-label="Pages d’exercices"></nav>
+<h1 id="h1"></h1>
+<p class="sub" id="sub"></p>
+<nav role="tablist" id="tabs">
+<button role="tab" data-t="quiz" aria-selected="true">Quiz</button>
+<button role="tab" data-t="sch" aria-selected="false">Schémas à compléter</button>
+</nav>
+
+<section id="quiz" class="on"><div class="pick" id="qlv"></div><div class="card" id="qbox"></div></section>
+
+<section id="sch">
+<div class="pick" id="lv"><button data-lv="1" aria-pressed="true">Niveau 1 : listes déroulantes</button><button data-lv="2" aria-pressed="false">Niveau 2 : banque de mots</button><button data-lv="3" aria-pressed="false">Niveau 3 : sans aide</button></div>
+<div class="pick" id="ex"><button data-ex="flow" aria-pressed="true">Circuit nerveux</button><button data-ex="body" aria-pressed="false">Corps humain</button><button data-ex="marc" aria-pressed="false">Cas de Marc</button></div>
+<div class="card" id="exo"></div>
+</section>
+<footer id="src"></footer>
+</main>
+
+<script src="data1.js"></script>
+<script src="moteur.js"></script>
+</body>
+</html>
